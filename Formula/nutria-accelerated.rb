@@ -1,30 +1,30 @@
 class NutriaAccelerated < Formula
   desc "Experimental accelerated native edition of Nutria"
   homepage "https://nutrialang.org/"
-  version "0.55.0"
+  version "0.56.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.55.0/nutria-accelerated-v0.55.0-darwin-arm64.tar.gz"
-      sha256 "0bf89ec8344dcee118f9a0b0977c9b0274ed0f6a5c7c47d9c383bc9d0d7a85cd"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.56.0/nutria-accelerated-v0.56.0-darwin-arm64.tar.gz"
+      sha256 "8bb6092b261fb789556f742e9bb6a9032410a6f645fcc5269d778488e9bf5504"
     end
 
     on_intel do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.55.0/nutria-accelerated-v0.55.0-darwin-amd64.tar.gz"
-      sha256 "7903d7f1e24c69a8cc0f7c63689fe06134139fe4fcc31b7000256607f3971d8e"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.56.0/nutria-accelerated-v0.56.0-darwin-amd64.tar.gz"
+      sha256 "204b9b5c8001a4f5e87caaae8db92b6f00713b2371809e656ef16e4e755d9943"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.55.0/nutria-accelerated-v0.55.0-linux-arm64.tar.gz"
-      sha256 "3cfb4450b1fcdd3bd0a9db45c4aacccd0a3f457caa4d962f2ac4de4847f196e6"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.56.0/nutria-accelerated-v0.56.0-linux-arm64.tar.gz"
+      sha256 "e17bf1dfe68b896091cff02105c8269ad4bb5bd68c15d538df5966dee86882e0"
     end
 
     on_intel do
-      url "https://github.com/nutria-lang/nutriac/releases/download/v0.55.0/nutria-accelerated-v0.55.0-linux-amd64.tar.gz"
-      sha256 "ea23a15489afd1164d8646dc4921864d50b51e289d03256a379d11c803c0a656"
+      url "https://github.com/nutria-lang/nutriac/releases/download/v0.56.0/nutria-accelerated-v0.56.0-linux-amd64.tar.gz"
+      sha256 "56e58f0695ecff14c5e84023e032627d81187330ca7ebbfc4e52676478b19afe"
     end
   end
 
